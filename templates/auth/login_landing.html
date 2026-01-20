@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>RMS – Select Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+    <style>
+        /* Container for the three login boxes */
+        .landing-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 900px;
+            z-index: 1;
+        }
+
+        .landing-card {
+            flex: 1 1 250px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px 25px;
+            border-radius: 25px;
+            box-shadow: 0 20px 45px rgba(236, 72, 153, 0.35);
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .landing-card:hover {
+            transform: translateY(-5px) scale(1.03);
+        }
+
+        .landing-card h3 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #db2777;
+            margin-bottom: 15px;
+        }
+
+        .landing-card p {
+            font-size: 0.95rem;
+            color: #6b7280;
+            margin-bottom: 20px;
+        }
+
+        .landing-card a {
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: 700;
+            color: #fff;
+            background: linear-gradient(135deg, #f472b6, #ec4899);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .landing-card a:hover {
+            background: linear-gradient(135deg, #ec4899, #f472b6);
+            transform: translateY(-2px) scale(1.03);
+        }
+
+        @media (max-width: 768px) {
+            .landing-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body class="auth-page">
+
+<div class="auth-wrapper">
+    <h2 class="auth-title">🌸 Recruitment Management System</h2>
+
+    <div class="landing-container">
+        <!-- Admin Login -->
+        <div class="landing-card">
+            <h3>Admin Login 🌸</h3>
+            <p>Access the admin dashboard and manage users, jobs, and applications.</p>
+            <a href="/login/admin">Login</a>
+        </div>
+
+        <!-- Employee Login -->
+        <div class="landing-card">
+            <h3>Employee Login 🌸</h3>
+            <p>Access your employee dashboard to manage jobs and applications.</p>
+            <a href="/login/employee">Login</a>
+        </div>
+
+        <!-- Candidate Login -->
+        <div class="landing-card">
+            <h3>Candidate Login 🌸</h3>
+            <p>Apply for jobs and track your applications in your candidate dashboard.</p>
+            <a href="/login/candidate">Login</a>
+        </div>
+    </div>
+</div>
+
+<div id="flower-background"></div>
+<script src="{{ url_for('static', filename='js/flowers.js') }}"></script>
+</body>
+</html>
